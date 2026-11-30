@@ -1,0 +1,5 @@
+{
+  "webview_engine": "Android WebView",
+  "map_engine": "Leaflet / WebView Map",
+  "world_map_html": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\" />\n  <script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>\n  <style>html, body, #map { height: 100%; margin: 0; }</style>\n</head>\n<body>\n  <div id=\"map\"></div>\n  <script>\n    var map = L.map('map').setView([20.0, 0.0], 2);\n    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {\n      maxZoom: 19,\n      attribution: '© OpenStreetMap'\n    }).addTo(map);\n  </script>\n</body>\n</html>"
+}

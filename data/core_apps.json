@@ -1,0 +1,15 @@
+{
+  "location": {
+    "enabled": true,
+    "mode": "world_map",
+    "default_query": "World Map"
+  },
+  "chrome": {
+    "enabled": true,
+    "home_url": "https://www.google.com"
+  },
+  "google": {
+    "enabled": true,
+    "search_base": "https://www.google.com/search?q="
+  }
+}
