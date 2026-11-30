@@ -1,5 +1,5 @@
 [app]
-title = ஜார்விஸ் ஏஐ
+title = JARVIS AI
 package.name = jarvisai
 package.domain = org.jarvisai
 source.dir = .
@@ -13,7 +13,7 @@ android.api = 33
 android.minapi = 21
 android.ndk = 25b
 android.accept_sdk_license = True
-icon.filename = %(source.dir)s/jarvis_logo.png
+icon.filename = %(source.dir)s/mini_jarvis_logo.png
 
 [buildozer]
 log_level = 2
